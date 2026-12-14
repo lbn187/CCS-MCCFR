@@ -1,0 +1,2 @@
+numpy
+open_spiel==1.6.3
